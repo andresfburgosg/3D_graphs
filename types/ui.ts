@@ -37,3 +37,13 @@ export type GraphLoaderProps = {
 export type GraphPopupProps = {
   message: string;
 };
+
+export type TableHeaderSortBtnProps = React.ComponentProps<"button"> & {
+  columnId: string;
+  columnName: string;
+  sortDirection: string | boolean;
+};
+
+export type TextInputProps = React.ComponentProps<"input"> & {
+  className?: string;
+};
