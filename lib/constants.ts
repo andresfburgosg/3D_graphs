@@ -12,6 +12,11 @@ export const globeProps = Object.freeze({
   title: "Globe Graph",
   description: "",
 });
+export const audienceTopologyTableProps = Object.freeze({
+  graphKey: "audience-topology-table",
+  title: "Audience Topology Table",
+  description: "",
+});
 export const topologyMetricOneIndexes = [20, 40, 60, 80, 100];
 export const topologyMetricOneColors = [
   "ff0000",
